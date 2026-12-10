@@ -1,2 +1,3 @@
-# dhruva
-building a live sampling engine that pairs cheap digital polls with verified doorstep truth, routing field budget straight to remaining blind spots
+Dhruva is a research initiative exploring how to measure fast-changing populations accurately for far less money. Traditional doorstep surveys produce reliable numbers, but they are slow, expensive, and depend on household lists that go out of date quickly. Cheap online and phone polls gather thousands of answers in hours, yet they miss large groups of people and produce slanted results. Dhruva explores uniting both inside one live system, using small, verified doorstep checks to fix the slant in cheap digital volume.
+
+Shaped around real conditions in Bangladesh such as tall city blocks, moving river islands, shared family phones, and blocked doorways, the idea treats data collection as a live loop instead of a fixed plan. As answers and refusal records arrive, the system directs field budgets straight toward missed groups, adjusts for people answering screens differently than strangers, and stops spending once extra money no longer makes the final number more accurate.
